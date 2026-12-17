@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">BasketballScore</string>
+    <string name="_0_0">0:0</string>
+    <string name="pointsPerScore">Points per throw:</string>
+    <string name="change">2</string>
+    <string name="north">North</string>
+    <string name="south">South</string>
+    <string name="finish">Finish match</string>
+    <string name="winner_is">Winner</string>
+    <string name="new_match">New match</string>
+    <string name="last_match">Last match: %1$s</string>
+    <string name="no_last_match">Last match: none</string>
+    <string name="point_1">1 point</string>
+    <string name="point_2">2 points</string>
+    <string name="point_3">3 points</string>
+    <string name="play_until_next">Play until the next score</string>
+    <string name="finish_title">Finish match?</string>
+    <string name="finish_message">The final score will be saved.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="winner_team">Winner: %1$s</string>
+    <string name="final_score">Final score: %1$d:%2$d</string>
+    <string name="score_diff">Difference: %1$d</string>
+</resources>
